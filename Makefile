@@ -117,41 +117,41 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named TwoSums
+# Target rules for targets named two
 
 # Build rule for target.
-TwoSums: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 TwoSums
-.PHONY : TwoSums
+two: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 two
+.PHONY : two
 
 # fast build rule for target.
-TwoSums/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TwoSums.dir/build.make CMakeFiles/TwoSums.dir/build
-.PHONY : TwoSums/fast
+two/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/two.dir/build.make CMakeFiles/two.dir/build
+.PHONY : two/fast
 
-src/TwoSums.o: src/TwoSums.cc.o
-.PHONY : src/TwoSums.o
+src/Add-Two-Numbers.o: src/Add-Two-Numbers.cc.o
+.PHONY : src/Add-Two-Numbers.o
 
 # target to build an object file
-src/TwoSums.cc.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TwoSums.dir/build.make CMakeFiles/TwoSums.dir/src/TwoSums.cc.o
-.PHONY : src/TwoSums.cc.o
+src/Add-Two-Numbers.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/two.dir/build.make CMakeFiles/two.dir/src/Add-Two-Numbers.cc.o
+.PHONY : src/Add-Two-Numbers.cc.o
 
-src/TwoSums.i: src/TwoSums.cc.i
-.PHONY : src/TwoSums.i
+src/Add-Two-Numbers.i: src/Add-Two-Numbers.cc.i
+.PHONY : src/Add-Two-Numbers.i
 
 # target to preprocess a source file
-src/TwoSums.cc.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TwoSums.dir/build.make CMakeFiles/TwoSums.dir/src/TwoSums.cc.i
-.PHONY : src/TwoSums.cc.i
+src/Add-Two-Numbers.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/two.dir/build.make CMakeFiles/two.dir/src/Add-Two-Numbers.cc.i
+.PHONY : src/Add-Two-Numbers.cc.i
 
-src/TwoSums.s: src/TwoSums.cc.s
-.PHONY : src/TwoSums.s
+src/Add-Two-Numbers.s: src/Add-Two-Numbers.cc.s
+.PHONY : src/Add-Two-Numbers.s
 
 # target to generate assembly for a file
-src/TwoSums.cc.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TwoSums.dir/build.make CMakeFiles/TwoSums.dir/src/TwoSums.cc.s
-.PHONY : src/TwoSums.cc.s
+src/Add-Two-Numbers.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/two.dir/build.make CMakeFiles/two.dir/src/Add-Two-Numbers.cc.s
+.PHONY : src/Add-Two-Numbers.cc.s
 
 # Help Target
 help:
@@ -161,10 +161,10 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... TwoSums"
-	@echo "... src/TwoSums.o"
-	@echo "... src/TwoSums.i"
-	@echo "... src/TwoSums.s"
+	@echo "... two"
+	@echo "... src/Add-Two-Numbers.o"
+	@echo "... src/Add-Two-Numbers.i"
+	@echo "... src/Add-Two-Numbers.s"
 .PHONY : help
 
 

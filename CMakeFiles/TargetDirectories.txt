@@ -1,3 +1,3 @@
-/home/gigu/leetcode/CMakeFiles/TwoSums.dir
+/home/gigu/leetcode/CMakeFiles/two.dir
 /home/gigu/leetcode/CMakeFiles/edit_cache.dir
 /home/gigu/leetcode/CMakeFiles/rebuild_cache.dir
